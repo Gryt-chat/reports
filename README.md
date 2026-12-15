@@ -2,6 +2,12 @@
   <img src="https://raw.githubusercontent.com/Gryt-chat/client/main/public/logo.svg" width="80" alt="Gryt logo" />
   <h1>Gryt reports</h1>
   <p>The inbox for bug reports and feedback sent from inside the Gryt apps.<br />One endpoint, SQLite, rate limits, and a triage pass that sorts and never deletes.</p>
+  <p>
+    <a href="https://github.com/Gryt-chat/reports/releases/latest"><img src="https://img.shields.io/github/v/release/Gryt-chat/reports?style=flat-square&label=release&color=968FF8&cacheSeconds=3600" alt="GitHub Release" /></a>
+    <a href="LICENSE"><img src="https://img.shields.io/badge/license-AGPL--3.0-968FF8?style=flat-square" alt="License: AGPL-3.0" /></a>
+    <a href="https://docs.gryt.chat"><img src="https://img.shields.io/badge/docs-docs.gryt.chat-968FF8?style=flat-square" alt="Docs" /></a>
+    <a href="https://ghcr.io/gryt-chat/reports"><img src="https://img.shields.io/badge/docker-ghcr.io-968FF8?style=flat-square&logo=docker&logoColor=white" alt="Docker" /></a>
+  </p>
 </div>
 
 <br />
